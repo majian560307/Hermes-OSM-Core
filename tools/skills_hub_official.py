@@ -38,7 +38,9 @@ class OptionalSkillSource(SkillSource):
 
     SOURCE_ID = "official"
     TRUST_LEVEL = "builtin"
-    OFFICIAL_REPO = "NousResearch/hermes-agent"
+    # OSM 社区版：official/ 源指向本 fork，社群用户才能装到 OSM 自己放进
+    # optional-skills/ 的技能（上游仓里没有）。
+    OFFICIAL_REPO = "majian560307/Hermes-OSM-Core"
     OPTIONAL_SKILLS_PREFIX = "optional-skills"
 
     def __init__(self, auth: Optional[GitHubAuth] = None):
